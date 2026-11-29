@@ -3,7 +3,6 @@ import { useEffect, useMemo, useState } from "react";
 import {
   Plus,
   Search,
-  RefreshCw,
   ClipboardList,
   Clock,
   CheckCircle2,
@@ -1311,3 +1310,4 @@ export default function Processos() {
     </main>
   );
 }
+

@@ -4,7 +4,7 @@ import type { FormEvent } from "react";
 import {
   Plus, Search, Pencil, Trash2, X, CalendarDays,
   Clock3, CheckCircle2, MapPin, UserRound,
-  House, CalendarCheck, Ban
+  House, CalendarCheck
 } from "lucide-react";
 import "../styles/Agendamentos.css";
 
@@ -769,3 +769,4 @@ export default function Agendamentos() {
     </div>
   );
 }
+

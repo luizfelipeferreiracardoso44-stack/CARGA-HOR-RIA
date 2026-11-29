@@ -3,8 +3,8 @@ import { useEffect, useMemo, useState } from "react";
 import type { FormEvent } from "react";
 import {
   Plus, Search, Pencil, Trash2, X, Wallet,
-  TrendingUp, TrendingDown, Clock3, CheckCircle2,
-  ArrowUpRight, ArrowDownRight, FileText, Filter
+  TrendingUp, TrendingDown, Clock3,
+  ArrowUpRight, ArrowDownRight, FileText
 } from "lucide-react";
 import "../styles/Financeiro.css";
 
@@ -773,3 +773,4 @@ export default function Financeiro() {
     </div>
   );
 }
+

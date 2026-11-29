@@ -4,7 +4,7 @@ import type { FormEvent } from "react";
 import {
   Plus, Search, Pencil, Trash2, X, FileText,
   CheckCircle2, Clock3, AlertCircle, CalendarDays,
-  House, UserRound, CircleDollarSign
+  House, CircleDollarSign
 } from "lucide-react";
 import "../styles/Contratos.css";
 
@@ -486,3 +486,4 @@ export default function Contratos() {
     </div>
   );
 }
+
